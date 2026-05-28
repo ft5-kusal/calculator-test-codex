@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+build/
+.gradle/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.env
+.env.local
+*.tsbuildinfo
